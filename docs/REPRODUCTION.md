@@ -1,6 +1,16 @@
 # Reproduire / Reproduce
 
-Requires Node.js >=22, no package installation. Clone this repository, then run `npm run verify`, `npm test`, `npm run build`, `npm start` in that order. The local URL includes `/metadata-review-demo/`, matching GitHub Pages.
+## Vérifier les deux relevés
+
+Avec Node.js 22 ou plus récent, dans le dossier décompressé, exécutez `npm run verify`, `npm test` puis `npm run compare`. Aucun paquet à télécharger. Les six URL doivent être présentes une fois dans chaque relevé, avec les mêmes langues et le statut `pending_review`. Recalculez SHA-256 en UTF-8 sur les contenus des champs title, description, h1 et canonical dans cet ordre, séparés par un caractère LF, sans LF final. Les six paires donnent quatre empreintes modifiées et trois titres modifiés. Ce résultat porte uniquement sur ces quatre champs et ces deux dates.
+
+Le dossier `lab/` contient les sources de la simulation Edikka, version 1.1.0. Les liens 1.0.0 et les exports JSON historiques restent vérifiables. Utilisez `npm run replay -- fichier.json` avec un export de simulation. Le TXT d’une fiche personnelle transcrit un avis humain. Il ne contient pas une session de simulation. Ne publiez aucun export personnel dans les issues du dépôt.
+
+## Verify the two snapshots
+
+Use Node.js 22 or later. Run `npm run verify`, `npm test`, then `npm run compare` offline. Match one row per URL and language, verify the expected December file digest and all 12 individual fingerprints. Four of six fingerprints changed. Three titles changed. Personal TXT notes are separate from replayable simulation JSON. Keep personal files out of public issues.
+
+Building the optional evidence site and ZIP also requires Python 3. Run `npm run build` then `npm start`. The two evidence pages contain static HTML. The only optional script carries recognised preset links over to the exercise. All original data remains available for download.
 
 ## Five documented cases
 
@@ -41,7 +51,7 @@ CSV uses the 28 original review headers. URL points to the reserved `.example` f
 
 ## Offline and no script fallback
 
-Normal operation loads only bundled static resources. Stop network access to edikka.com after the page loads: interaction needs none of its endpoints. For a local script-blocked inspection, open `http://127.0.0.1:4186/metadata-review-demo/?nojs=1`; the local server sends `script-src 'none'`. Essential example, corpus, method and source links remain in initial HTML. This is a CSP fallback test, not a claim about every browser's JavaScript setting.
+Normal operation loads only bundled static resources. Stop network access to edikka.com after the page loads: interaction needs none of its endpoints. For a local script-blocked inspection, open `http://127.0.0.1:4186/metadata-review-demo/?nojs=1`; the local server sends `script-src 'none'`. Corpus, method, case links and downloads remain in the initial HTML. This is a CSP fallback test, not a claim about every browser's JavaScript setting.
 
 ## Deployment
 

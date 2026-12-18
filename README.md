@@ -1,28 +1,34 @@
-# Peut-on publier ce titre ? / Can we publish this title?
+# Peut-on publier ce titre ? · Can we publish this title?
 
-**[Démonstration FR](https://edikkaweb.github.io/metadata-review-demo/) · [English demo](https://edikkaweb.github.io/metadata-review-demo/index-en.html)**
+**[Essayer le labo en français](https://www.edikka.com/bibliotheque/validation-des-titres#experiment) · [Try the lab in English](https://www.edikka.com/en/library/title-review#experiment)**
 
-Examinez les sources, les contrôles et la décision éditoriale. Exemple initial : une entreprise fictive, **Atelier Orbe**, décrit un audit, son rapport et sa restitution. Une proposition ajoute « gratuit en 24 h » sans preuve de tarif ni délai. Retirer ces promesses fait disparaître les alertes correspondantes, mais n'approuve pas automatiquement le titre.
+L’IA attribue à un audit web la gratuité et le délai du devis. La source contredit le prix annoncé et ne précise aucun délai pour l’audit. Retrouvez le défi, les cinq cas et la fiche de relecture personnelle sur Edikka.
 
-Examine sources, checks and editorial decisions. The initial fictional case adds “free within 24 hours” to an audit offer without price or timing evidence. Removing these promises resolves their specific flags; it does not automatically approve the title.
+An AI title attaches a quote’s price and turnaround to the audit itself. The source contradicts the price and gives no deadline for the audit. Try the opening exercise, five cases and personal worksheet on Edikka.
 
-![Aperçu de la démonstration Edikka](docs/preview.jpg)
+[Preuves FR](https://edikkaweb.github.io/metadata-review-demo/#replay) · [Evidence EN](https://edikkaweb.github.io/metadata-review-demo/index-en.html#replay) · [Kit hors ligne / Offline ZIP](https://edikkaweb.github.io/metadata-review-demo/metadata-review.zip)
 
-## Two separate spaces / Deux espaces distincts
+## Deux relevés · Two snapshots
 
-- Five editable fictional scenarios: unsupported promise, similar titles, protected metadata, changed evidence, and unchanged replay. Bilingual source variants, structured facts, expected initial outcomes and explanations are published in [data/scenarios.json](data/scenarios.json).
-- Six **read-only real Edikka observations**, dated **22 September 2026**, kit **1.0.2**. Their `pending_review` decisions and original values never change. No full historical page body is available in this corpus. Opening a current URL does not open a September archive.
+Entre le 22 septembre et le 16 décembre 2026, sur six pages Edikka, quatre empreintes ont changé et trois titres ont été retouchés. Sur la page SEO en anglais, la description seule a changé. Les douze observations restent en attente de relecture. Le corps complet des pages ne figure pas dans ces relevés.
 
-Demo **1.0.0**, rules **1.0.0**. Browser-only state in memory. No account, API, model call, tracker, local storage or CMS write. Only static files from the demo are loaded; normal operation does not query edikka.com. Free text is not put in share links. UI language can change while preserving scenario content and decisions; selecting another case starts its fictional content in the current interface language.
+The same six URLs were sampled on 22 September and 16 December 2026. Four fingerprints changed and three titles changed. Only the description changed on the English SEO services page. The twelve observations remain pending review. Neither snapshot includes the full page bodies.
 
-## Run / Exécuter
+- [Septembre / September](originals/corpus-edikka-2026-09-22.csv) · [Décembre / December](lab/corpus-2026-12-16.csv) · [Écarts / Differences](https://edikkaweb.github.io/metadata-review-demo/data/comparison.json)
+- [Scénarios fictifs / Fictional cases](lab/scenarios.mjs) · [Tests](tests/) · [Protocole / Protocol](docs/REPRODUCTION.md)
+
+## Exécuter / Run
+
+Avec Node.js 22 ou plus récent, lancez les trois premières commandes dans l’archive décompressée. Aucune connexion ni installation de paquets requise. Python 3 sert uniquement à reconstruire le ZIP pendant la génération de la page de preuves.
+
 
 Node.js 22 or later, no dependencies.
 
 ```sh
 npm run verify    # frozen originals, bytes, hashes, six CSV rows and four-field hashes
 npm test          # risk-based engine tests, no network
-npm run build     # static FR/EN HTML, assets, bundled data and manifest
+npm run compare   # 6 URL pairs, 4 changed fingerprints, 3 changed titles
+npm run build     # optional evidence site and ZIP, needs Python 3
 npm start         # http://127.0.0.1:4186/metadata-review-demo/
 node src/replay.mjs promise --source=free --proposal=free
 node src/replay.mjs unchanged --apply=true
@@ -61,17 +67,17 @@ Share links contain only public scenario ID, documented evidence/proposal varian
 
 ## Files
 
-`originals/`: unchanged public kit + separately saved parent contract. `data/`: import provenance and derived bilingual scenario catalogue. `src/core.mjs`: CSV, hashing, similarity. `src/scenarios.mjs`: bounded fixtures. `src/engine.mjs`: controls and pure transitions. `src/render.mjs`, `src/app.mjs`, `src/style.css`: presentation. `dist/`: generated Pages site, with static essential HTML and six corpus observations. Tests are independent of the DOM.
+`originals/`: unchanged public kit + separately saved parent contract. `data/`: import provenance and derived bilingual scenario catalogue. `lab/`: current Edikka modules, two readings and 1.1 scenarios. `src/`: historical 1.0 engine, archive verification, comparison and static generator. `dist/`: generated evidence pages, download and checksums. The website template and branding remain on Edikka. Tests are independent of the DOM.
 
 ## Verification and limits
 
-See [actual verification record](docs/TESTING.md), [reproduction](docs/REPRODUCTION.md) and [changelog](CHANGELOG.md). No screen-reader testing or broad WCAG certification is implied. Passing checks does not prove truth or publication readiness.
+See [historical verification record (1 October)](docs/TESTING.md), [reproduction](docs/REPRODUCTION.md) and [changelog](CHANGELOG.md). No screen-reader testing or broad WCAG certification is implied. Passing checks does not prove truth or publication readiness.
 
 ## Sources and licences
 
 [Edikka kit and library](https://www.edikka.com/bibliotheque#instrument-metadata-review-kit) · [article FR](https://www.edikka.com/insights/ia-automatisation-web/automatiser-meta-title-description) · [article EN](https://www.edikka.com/en/insights/ai-web-automation/automating-meta-titles-descriptions).
 
-Original kit resources © Edikka, **CC BY 4.0**; preserve [original licence](originals/LICENSE.txt). The licence text still says 1.0.0; the manifest declares 1.0.2, and originals are not rewritten to conceal that difference. New demonstration code and fictional scenarios: **MIT**, see [LICENSE](LICENSE). Cite Bertrand Morel / Edikka for imported data, with kit version and access date from provenance.
+Original kit and December snapshot © Edikka, **CC BY 4.0**; preserve [original licence](originals/LICENSE.txt). The licence text still says 1.0.0; the manifest declares 1.0.2, and originals are not rewritten to conceal that difference. New demonstration code and fictional scenarios: **MIT**, see [LICENSE](LICENSE). Cite Bertrand Morel / Edikka for imported data, with kit version and access date from provenance.
 
 [Contribuer / Contributing](CONTRIBUTING.md) · [Toutes les démonstrations / All experiments](https://edikkaweb.github.io/)
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0 — 2026-12-18
+
+- Bilingual evidence pages and offline reproduction kit. The interactive workshop lives on Edikka.
+- December snapshot, paired field differences, current engine, 1.0 link compatibility and version-aware simulation replay.
+
 ## 1.0.0 — 2026-10-01
 
 - Five bilingual fictional scenarios, structured evidence and exact published similarity method.

@@ -1,19 +1,21 @@
 import { readFile } from "node:fs/promises";
-import {
+import { verify } from "./verify.mjs";
+const [arg = "promise", ...flags] = process.argv.slice(2),
+  data = await verify();
+const input = arg.endsWith(".json") ? JSON.parse(await readFile(arg,"utf8")) : null;
+const legacy = input?.state?.scenarioVersion === "1.0.0";
+const {
   initialState,
   transition,
   exportSession,
   controls,
   binding,
   definition,
-} from "./engine.mjs";
-import { canonical, VERSIONS } from "./core.mjs";
-import { verify } from "./verify.mjs";
-const [arg = "promise", ...flags] = process.argv.slice(2),
-  data = await verify();
+} = await import(legacy ? "./engine.mjs" : "../lab/engine.mjs");
+const { canonical, VERSIONS } = await import(legacy ? "./core.mjs" : "../lab/core.mjs");
 let state;
 if (arg.endsWith(".json")) {
-  const input = JSON.parse(await readFile(arg, "utf8"));
+  if (!input || input.state?.scenarioVersion !== VERSIONS.demo) throw Error("Unsupported scenario version");
   if (
     input.schema !== VERSIONS.session ||
     input.kind !== "educational_simulation" ||
@@ -23,7 +25,7 @@ if (arg.endsWith(".json")) {
   state = input.state;
   const d = definition(state);
   if (
-    !d.sources[state.source] ||
+    !Object.hasOwn(d.sources, state.source) ||
     state.rules !== VERSIONS.rules ||
     typeof state.proposal.title !== "string" ||
     typeof state.proposal.description !== "string"
@@ -39,6 +41,9 @@ if (arg.endsWith(".json")) {
     "fingerprints",
     "proposal",
     "retainedValue",
+    "evidence",
+    "decision",
+    "editorialVersion",
     "approvalCurrent",
   ])
     if (canonical(input[key]) !== canonical(recalculated[key]))

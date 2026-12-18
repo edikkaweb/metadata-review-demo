@@ -1,0 +1,32 @@
+:root{color-scheme:light;--ink:#0c202a;--green:#415b21;--lime:#deec95;--line:#bdcac5;font:100%/1.6 system-ui,sans-serif;color:var(--ink);background:#f6f7f3}
+*{box-sizing:border-box}
+body,h1,h2,p,dl,dd{margin:0}body{overflow-wrap:anywhere}
+main,header,footer{width:min(70rem,90%);margin:auto}
+header,footer,nav,.links{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem}
+header,footer{padding:1.55rem 0}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:.24em;font-weight:600}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #1169ba;outline-offset:5px}
+section{padding:clamp(2rem,4vw,3.8rem) 0;border-bottom:1px solid var(--line);scroll-margin-top:1rem}
+.lead{padding:clamp(1.45rem,5vw,4.6rem);background:var(--ink);color:white;border:0}
+.label,dt{font-weight:650;letter-spacing:.11em;text-transform:uppercase;font-size:.81rem;color:var(--green)}
+.lead .label,.lead a{color:var(--lime)}
+h1,h2{font-weight:500;line-height:1.1;letter-spacing:-.04em;text-wrap:balance}
+h1{font-size:clamp(2.1rem,5.7vw,4.65rem);max-width:23ch;margin:.4em 0}
+h2{font-size:clamp(1.6rem,3vw,2.4rem);margin:.36em 0 .7em}
+p{max-width:65ch}p+p,.links,nav{margin-top:1.15rem}
+nav,.links{justify-content:start;gap:.8rem 1.65rem}
+.lead .cta{display:inline-block;background:var(--lime);padding:.8rem 1.2rem;color:var(--ink);text-decoration:none}
+.lead .cta:hover{background:#fff}.lead :focus-visible{outline-color:white}
+dl{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin:1.6rem 0}
+dl div{border-top:1px solid var(--line);padding:.88rem 0}
+dd{font-size:clamp(2.2rem,4vw,4rem);line-height:1.2;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:1rem;margin-top:1.3rem;table-layout:fixed}
+caption{text-align:left;color:#41565c;padding:.6rem 0}
+td,th{border-bottom:1px solid var(--line);padding:.85rem .65rem;text-align:left;vertical-align:top}
+th{font-weight:600}thead{background:#e5ebe8}
+pre{padding:1.25rem;white-space:pre-wrap;overflow-wrap:anywhere;color:white;background:var(--ink);font-size:1rem}
+ol li a{display:inline-block;min-height:44px;padding-block:.56rem}
+summary{cursor:pointer;color:var(--green);padding:.8rem 0;font-weight:600}
+footer{padding-block:1.8rem 3.2rem}
+@media(max-width:38rem){dl{grid-template-columns:1fr;gap:0}dl div{display:flex;align-items:center;justify-content:space-between;gap:1rem}td,th{padding:.75rem .32rem;font-size:.92rem}header,footer{font-size:.92rem}nav{align-items:start;flex-direction:column}}

@@ -3,13 +3,14 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 const root = fileURLToPath(new URL("../dist/", import.meta.url)),
-  port = 4186,
+  port = Number(process.env.PORT || 4186),
   prefix = "/metadata-review-demo/";
 const types = {
   ".html": "text/html; charset=utf-8",
   ".mjs": "text/javascript; charset=utf-8",
   ".css": "text/css; charset=utf-8",
   ".json": "application/json",
+  ".zip": "application/zip",
   ".csv": "text/csv; charset=utf-8",
   ".md": "text/plain; charset=utf-8",
   ".txt": "text/plain; charset=utf-8",

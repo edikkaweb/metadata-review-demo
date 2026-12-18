@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "files": [
     {
       "path": "assets/app.mjs",
@@ -17,6 +17,16 @@
       "sha256": "b3836c5dfec30bac255012a4df03f331905c2acb01e3e80e58e537b17123fefa"
     },
     {
+      "path": "assets/evidence.css",
+      "bytes": 2542,
+      "sha256": "cf9ea7245b6de3dcd26dd08e5a36701461f198df246f6e689ba5d6315f979d61"
+    },
+    {
+      "path": "assets/fragment.mjs",
+      "bytes": 1168,
+      "sha256": "046901fb697dc3616d5963c9964177306d3be6edcd13ae9f2f06650144bf8638"
+    },
+    {
       "path": "assets/render.mjs",
       "bytes": 33545,
       "sha256": "bd9fc41a36c3e8a4ad20f1f4ea0c7d4a951c02f0e54fc520caf207f68c4f7d0c"
@@ -32,9 +42,24 @@
       "sha256": "cf47a10a04bad009c65013090e0bb57abc1bbfb7f554e75e7ec7132341430566"
     },
     {
+      "path": "data/comparison.json",
+      "bytes": 2150,
+      "sha256": "7f3ae8f028bcd8ce4422fdc2bd42e5d4a7340128375f569134963ee2150896c6"
+    },
+    {
+      "path": "data/corpus-2026-12-16.csv",
+      "bytes": 3635,
+      "sha256": "7488f69cf2d43f7b0a87b425c2fc3aba4ad3dd7f9d0c2feb10d0dbda88b1a709"
+    },
+    {
       "path": "data/corpus.json",
       "bytes": 11737,
       "sha256": "118e669333e4a7e4a9a0188a77f9ce88d1656095fbf9a06ebbb6907369dbf717"
+    },
+    {
+      "path": "data/current.json",
+      "bytes": 31618,
+      "sha256": "43f7699943930568fcdf1d39a0cf598cce18a46cac352466d223e756eec78033"
     },
     {
       "path": "data/provenance.json",
@@ -48,13 +73,18 @@
     },
     {
       "path": "index-en.html",
-      "bytes": 28689,
-      "sha256": "d2e88ebc687770807b0bd74f85d00ae8e8dd918ad698006d2aab96cc0df81169"
+      "bytes": 5621,
+      "sha256": "7d40170269191c4d169dccbabceec81c7f94507f35ea7965f132df8a19b376ad"
     },
     {
       "path": "index.html",
-      "bytes": 30058,
-      "sha256": "d77f25d98796b5c04df4a170dbb3d08b58eaa1e20b606d282266b73e18b7e358"
+      "bytes": 5874,
+      "sha256": "d8118608e858b0c058b731cb2dff536a1931ff25906d159fbbaf8014ac7f5b7c"
+    },
+    {
+      "path": "metadata-review.zip",
+      "bytes": 431192,
+      "sha256": "e615ca0427a4e885ee3e9683e739fd153ba9ce2573174c1601d52ebcb62d76b6"
     },
     {
       "path": "originals/corpus-edikka-2026-09-22.csv",
@@ -105,6 +135,11 @@
       "path": "originals/serp-observation-template.csv",
       "bytes": 176,
       "sha256": "339debfe0590d864d2cf02bd27767a0ab0f9344afebcc73c2e7413ca290a3790"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "bytes": 86,
+      "sha256": "a5dccfbd247cdca42cb0b8de602f27cdd88b9dbe0066b073cade190551c8b10b"
     }
   ]
 }

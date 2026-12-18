@@ -1,0 +1,61 @@
+{
+  "pages": 6,
+  "changed": 4,
+  "titles": 3,
+  "rows": [
+    {
+      "url": "https://www.edikka.com/insights/ia-automatisation-web/automatiser-meta-title-description",
+      "locale": "fr",
+      "changes": [
+        "title",
+        "description",
+        "h1"
+      ],
+      "before": "sha256:9ea0eceda6cd68145c2f47d498f0754b3ab5e8308c778cbb49acadc472609b18",
+      "after": "sha256:94af4e42d175e1a5961aa7f14f0ba05d8df331b02dade5c751f88b50f6e130d5"
+    },
+    {
+      "url": "https://www.edikka.com/en/insights/ai-web-automation/automating-meta-titles-descriptions",
+      "locale": "en",
+      "changes": [
+        "title",
+        "description",
+        "h1"
+      ],
+      "before": "sha256:158afdacff9048629478e265fa477aa06225417fc6b9cf3be840b1f8520a6fa0",
+      "after": "sha256:c1f302c2cc91d1b35f6f18389f1c677f68098ad565c6743cc5f49f19f7ee8342"
+    },
+    {
+      "url": "https://www.edikka.com/insights/ia-automatisation-web/automatisation-seo-ia",
+      "locale": "fr",
+      "changes": [],
+      "before": "sha256:0830ecb678164b042128d9586892311f2a459a6b1708c007df62a3cfe3504383",
+      "after": "sha256:0830ecb678164b042128d9586892311f2a459a6b1708c007df62a3cfe3504383"
+    },
+    {
+      "url": "https://www.edikka.com/en/insights/ai-web-automation/ai-seo-automation",
+      "locale": "en",
+      "changes": [],
+      "before": "sha256:b31ed0762016da027902e3ee6c3e1143025c192f4f3e3e942fcc0be13bea98d7",
+      "after": "sha256:b31ed0762016da027902e3ee6c3e1143025c192f4f3e3e942fcc0be13bea98d7"
+    },
+    {
+      "url": "https://www.edikka.com/expertise/seo",
+      "locale": "fr",
+      "changes": [
+        "title"
+      ],
+      "before": "sha256:e6cfc84445d966b3bc00976f9235660c1f9e780f12543c8ddebf3f1757169c80",
+      "after": "sha256:29b57f6e2433f8d63c925f4565dcb96179960342d8eeed2bfb55fee48152f6c6"
+    },
+    {
+      "url": "https://www.edikka.com/en/expertise/seo",
+      "locale": "en",
+      "changes": [
+        "description"
+      ],
+      "before": "sha256:93491a711d03f30eb2842ddbab134ea683d53aae30c7700545ac600d6565c287",
+      "after": "sha256:48d43473f808ea23334215d9c9b491663e5d00585162eeda16374cb3bc0cf031"
+    }
+  ]
+}
