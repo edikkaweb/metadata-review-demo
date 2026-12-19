@@ -12,25 +12,25 @@
 <main>
 <section class="lead">
 <p class="label">AI and editorial review</p>
-<h1>Four pages changed. Only three titles did.</h1>
-<p>Compare six Edikka pages on two dates, recompute their metadata fingerprints and replay five fictional editorial decisions offline.</p>
+<h1>Six pages compared. Three title tags changed.</h1>
+<p>At least one of the four fields changed on four of the six pages. Compare the browser tab title (<code>title</code> tag), meta description, main page heading (H1) and canonical URL.</p>
 <nav aria-label="Quick links"><a class="cta" data-lab href="https://www.edikka.com/en/library/title-review#experiment">Try the lab on Edikka</a><a href="#replay">Reproduce the result</a></nav>
 </section>
 <section id="corpus">
 <p class="label">Edikka snapshots · 2026</p>
-<h2>An unchanged title can hide an edit.</h2>
-<p>On the English SEO services page, only the description changed. Checking the title alone would have missed that edit.</p>
-<dl><div><dt>Pages compared</dt><dd>6</dd></div><div><dt>Fingerprints changed</dt><dd>4</dd></div><div><dt>Titles changed</dt><dd>3</dd></div></dl>
+<h2>Same title, same fingerprint?</h2>
+<p>On the English SEO services page, only the meta description changed. Checking the <code>title</code> tag alone would have missed that difference.</p>
+<dl><div><dt>Pages compared</dt><dd>6</dd></div><div><dt>Fingerprints changed</dt><dd>4</dd></div><div><dt>Title tags changed</dt><dd>3</dd></div></dl>
 <table><caption>22 September to 16 December 2026</caption>
 <thead><tr><th scope="col">Page</th><th scope="col">Changed fields</th><th scope="col">Fingerprint</th></tr></thead>
-<tbody><tr><th scope="row">Title guide · FR</th><td>Title, Description, H1</td><td>Changed</td></tr><tr><th scope="row">Title guide · EN</th><td>Title, Description, H1</td><td>Changed</td></tr><tr><th scope="row">SEO automation · FR</th><td>None</td><td>Same</td></tr><tr><th scope="row">SEO automation · EN</th><td>None</td><td>Same</td></tr><tr><th scope="row">SEO services · FR</th><td>Title</td><td>Changed</td></tr><tr><th scope="row">SEO services · EN</th><td>Description</td><td>Changed</td></tr></tbody></table>
+<tbody><tr><th scope="row">Title guide · FR</th><td>Title tag, Meta description, H1</td><td>Changed</td></tr><tr><th scope="row">Title guide · EN</th><td>Title tag, Meta description, H1</td><td>Changed</td></tr><tr><th scope="row">SEO automation · FR</th><td>None</td><td>Same</td></tr><tr><th scope="row">SEO automation · EN</th><td>None</td><td>Same</td></tr><tr><th scope="row">SEO services · FR</th><td>Title tag</td><td>Changed</td></tr><tr><th scope="row">SEO services · EN</th><td>Meta description</td><td>Changed</td></tr></tbody></table>
 <div class="links"><a href="originals/corpus-edikka-2026-09-22.csv">22 September · CSV</a><a href="data/corpus-2026-12-16.csv">16 December · CSV</a><a href="data/comparison.json">Changes and fingerprints · JSON</a></div>
 </section>
 <section id="method">
 <p class="label">Method</p>
 <h2>What does the fingerprint measure?</h2>
-<p>Pages are matched by URL and language. For each row, SHA-256 is computed over the title, meta description, H1 and canonical URL in that order, encoded as UTF-8 with a single LF between fields.</p>
-<p>These snapshots do not contain the full page bodies. Matching fingerprints guarantee neither factual accuracy nor a particular title link in Google. All twelve rows remain pending review.</p>
+<p>Pages are matched by URL and language. For each row, SHA-256 is computed over the <code>title</code> tag, meta description, H1 and canonical URL in that order, encoded as UTF-8 with a single LF between fields.</p>
+<p>These snapshots do not contain the full page bodies. Matching fingerprints do not guarantee that the title reflects the page content or that Google will display it as written. All twelve rows remain pending review.</p>
 </section>
 <section id="scenarios">
 <p class="label">Atelier Orbe · Fictional examples</p>

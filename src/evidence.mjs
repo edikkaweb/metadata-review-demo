@@ -5,9 +5,9 @@ export function page(lang, results) {
  const url=origin+(en?"index-en.html":"");
  const lab="https://www.edikka.com/"+t("bibliotheque/validation-des-titres","en/library/title-review");
  const title=t("Relecture des titres IA · Preuves et méthode","AI title review · Evidence and method");
- const description=t("Comparez six pages Edikka à deux dates, recalculez les empreintes des métadonnées et rejouez les cinq décisions fictives hors ligne.","Compare six Edikka pages on two dates, recompute their metadata fingerprints and replay five fictional editorial decisions offline.");
+ const description=t("Comparez six pages Edikka à deux dates, recalculez les empreintes des métadonnées et rejouez les cinq décisions éditoriales fictives hors ligne.","Compare six Edikka pages on two dates, recompute their metadata fingerprints and replay five fictional editorial decisions offline.");
  const names=[t("Guide des titres","Title guide"),t("Automatisation SEO","SEO automation"),t("Expertise SEO","SEO services")];
- const labels={title:t("Titre","Title"),description:"Description",h1:"H1",canonical:t("URL canonique","Canonical URL")};
+ const labels={title:t("Balise title","Title tag"),description:t("Méta-description","Meta description"),h1:"H1",canonical:t("URL canonique","Canonical URL")};
  return `<!doctype html>
 <html lang="${lang}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -22,15 +22,15 @@ export function page(lang, results) {
 <main>
 <section class="lead">
 <p class="label">${t("IA et relecture éditoriale","AI and editorial review")}</p>
-<h1>${t("Quatre pages ont changé. Trois titres seulement.","Four pages changed. Only three titles did.")}</h1>
-<p>${description}</p>
+<h1>${t("Six pages comparées. Trois titres modifiés.","Six pages compared. Three title tags changed.")}</h1>
+<p>${t("Sur quatre des six pages, au moins un des quatre champs suivis a changé. Comparez le titre de l’onglet (balise <code>title</code>), la méta-description, le titre principal de la page (H1) et l’URL canonique.","At least one of the four fields changed on four of the six pages. Compare the browser tab title (<code>title</code> tag), meta description, main page heading (H1) and canonical URL.")}</p>
 <nav aria-label="${t("Accès direct","Quick links")}"><a class="cta" data-lab href="${lab}#experiment">${t("Essayer le labo sur Edikka","Try the lab on Edikka")}</a><a href="#replay">${t("Reproduire le résultat","Reproduce the result")}</a></nav>
 </section>
 <section id="corpus">
 <p class="label">${t("Relevés Edikka · 2026","Edikka snapshots · 2026")}</p>
-<h2>${t("Un titre inchangé peut masquer une modification.","An unchanged title can hide an edit.")}</h2>
-<p>${t("Sur la page SEO en anglais, seule la description a changé. Vérifier le titre seul aurait laissé passer cette modification.","On the English SEO services page, only the description changed. Checking the title alone would have missed that edit.")}</p>
-<dl>${[[t("Pages comparées","Pages compared"),results.pages],[t("Empreintes modifiées","Fingerprints changed"),results.changed],[t("Titres modifiés","Titles changed"),results.titles]].map(([label,n])=>`<div><dt>${label}</dt><dd>${n}</dd></div>`).join("")}</dl>
+<h2>${t("Même titre, même empreinte ?","Same title, same fingerprint?")}</h2>
+<p>${t("Sur la page de l’expertise SEO en anglais, seule la méta-description a changé. Une vérification limitée à la balise <code>title</code> aurait manqué cet écart.","On the English SEO services page, only the meta description changed. Checking the <code>title</code> tag alone would have missed that difference.")}</p>
+<dl>${[[t("Pages comparées","Pages compared"),results.pages],[t("Empreintes modifiées","Fingerprints changed"),results.changed],[t("Balises title modifiées","Title tags changed"),results.titles]].map(([label,n])=>`<div><dt>${label}</dt><dd>${n}</dd></div>`).join("")}</dl>
 <table><caption>${t("Du 22 septembre au 16 décembre 2026","22 September to 16 December 2026")}</caption>
 <thead><tr><th scope="col">Page</th><th scope="col">${t("Champs modifiés","Changed fields")}</th><th scope="col">${t("Empreinte","Fingerprint")}</th></tr></thead>
 <tbody>${results.rows.map(({changes,locale,before,after},i)=>`<tr><th scope="row">${names[Math.floor(i/2)]} · ${locale.toUpperCase()}</th><td>${changes.map(f=>labels[f]).join(", ")||t("Aucun","None")}</td><td>${before===after?t("Identique","Same"):t("Modifiée","Changed")}</td></tr>`).join("")}</tbody></table>
@@ -39,8 +39,8 @@ export function page(lang, results) {
 <section id="method">
 <p class="label">${t("Méthode","Method")}</p>
 <h2>${t("Que mesure l’empreinte ?","What does the fingerprint measure?")}</h2>
-<p>${t("Les pages sont appariées par URL et langue. Pour chaque ligne, le calcul SHA-256 utilise le titre, la meta description, le H1 puis l’URL canonique, en UTF-8, séparés par un saut de ligne LF.","Pages are matched by URL and language. For each row, SHA-256 is computed over the title, meta description, H1 and canonical URL in that order, encoded as UTF-8 with a single LF between fields.")}</p>
-<p>${t("Ces relevés ne contiennent pas le corps entier des pages. Une empreinte identique ne garantit ni la fidélité des promesses ni l’affichage du titre dans Google. Les douze lignes restent en attente de relecture.","These snapshots do not contain the full page bodies. Matching fingerprints guarantee neither factual accuracy nor a particular title link in Google. All twelve rows remain pending review.")}</p>
+<p>${t("Les pages sont appariées par URL et langue. Pour chaque ligne, le calcul SHA-256 utilise la balise <code>title</code>, la méta-description, le H1 puis l’URL canonique, en UTF-8, séparés par un saut de ligne LF.","Pages are matched by URL and language. For each row, SHA-256 is computed over the <code>title</code> tag, meta description, H1 and canonical URL in that order, encoded as UTF-8 with a single LF between fields.")}</p>
+<p>${t("Ces relevés ne contiennent pas le corps entier des pages. Une empreinte identique ne garantit ni que le titre reflète le contenu de la page ni que Google l’affichera tel quel. Les douze lignes restent en attente de relecture.","These snapshots do not contain the full page bodies. Matching fingerprints do not guarantee that the title reflects the page content or that Google will display it as written. All twelve rows remain pending review.")}</p>
 </section>
 <section id="scenarios">
 <p class="label">${t("Atelier Orbe · Fiction","Atelier Orbe · Fictional examples")}</p>

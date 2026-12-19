@@ -2,35 +2,35 @@
 <html lang="fr"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Relecture des titres IA · Preuves et méthode · Edikka</title>
-<meta name="description" content="Comparez six pages Edikka à deux dates, recalculez les empreintes des métadonnées et rejouez les cinq décisions fictives hors ligne.">
+<meta name="description" content="Comparez six pages Edikka à deux dates, recalculez les empreintes des métadonnées et rejouez les cinq décisions éditoriales fictives hors ligne.">
 <link rel="canonical" href="https://edikkaweb.github.io/metadata-review-demo/">
 <link rel="alternate" hreflang="fr" href="https://edikkaweb.github.io/metadata-review-demo/"><link rel="alternate" hreflang="en" href="https://edikkaweb.github.io/metadata-review-demo/index-en.html"><link rel="alternate" hreflang="x-default" href="https://edikkaweb.github.io/metadata-review-demo/">
-<meta property="og:type" content="website"><meta property="og:title" content="Relecture des titres IA · Preuves et méthode"><meta property="og:description" content="Comparez six pages Edikka à deux dates, recalculez les empreintes des métadonnées et rejouez les cinq décisions fictives hors ligne."><meta property="og:url" content="https://edikkaweb.github.io/metadata-review-demo/">
+<meta property="og:type" content="website"><meta property="og:title" content="Relecture des titres IA · Preuves et méthode"><meta property="og:description" content="Comparez six pages Edikka à deux dates, recalculez les empreintes des métadonnées et rejouez les cinq décisions éditoriales fictives hors ligne."><meta property="og:url" content="https://edikkaweb.github.io/metadata-review-demo/">
 <link rel="stylesheet" href="assets/evidence.css"><script type="module" src="assets/fragment.mjs"></script>
 </head><body>
 <header><strong>Edikka · Preuves</strong><a href="index-en.html" hreflang="en" lang="en">English</a></header>
 <main>
 <section class="lead">
 <p class="label">IA et relecture éditoriale</p>
-<h1>Quatre pages ont changé. Trois titres seulement.</h1>
-<p>Comparez six pages Edikka à deux dates, recalculez les empreintes des métadonnées et rejouez les cinq décisions fictives hors ligne.</p>
+<h1>Six pages comparées. Trois titres modifiés.</h1>
+<p>Sur quatre des six pages, au moins un des quatre champs suivis a changé. Comparez le titre de l’onglet (balise <code>title</code>), la méta-description, le titre principal de la page (H1) et l’URL canonique.</p>
 <nav aria-label="Accès direct"><a class="cta" data-lab href="https://www.edikka.com/bibliotheque/validation-des-titres#experiment">Essayer le labo sur Edikka</a><a href="#replay">Reproduire le résultat</a></nav>
 </section>
 <section id="corpus">
 <p class="label">Relevés Edikka · 2026</p>
-<h2>Un titre inchangé peut masquer une modification.</h2>
-<p>Sur la page SEO en anglais, seule la description a changé. Vérifier le titre seul aurait laissé passer cette modification.</p>
-<dl><div><dt>Pages comparées</dt><dd>6</dd></div><div><dt>Empreintes modifiées</dt><dd>4</dd></div><div><dt>Titres modifiés</dt><dd>3</dd></div></dl>
+<h2>Même titre, même empreinte ?</h2>
+<p>Sur la page de l’expertise SEO en anglais, seule la méta-description a changé. Une vérification limitée à la balise <code>title</code> aurait manqué cet écart.</p>
+<dl><div><dt>Pages comparées</dt><dd>6</dd></div><div><dt>Empreintes modifiées</dt><dd>4</dd></div><div><dt>Balises title modifiées</dt><dd>3</dd></div></dl>
 <table><caption>Du 22 septembre au 16 décembre 2026</caption>
 <thead><tr><th scope="col">Page</th><th scope="col">Champs modifiés</th><th scope="col">Empreinte</th></tr></thead>
-<tbody><tr><th scope="row">Guide des titres · FR</th><td>Titre, Description, H1</td><td>Modifiée</td></tr><tr><th scope="row">Guide des titres · EN</th><td>Titre, Description, H1</td><td>Modifiée</td></tr><tr><th scope="row">Automatisation SEO · FR</th><td>Aucun</td><td>Identique</td></tr><tr><th scope="row">Automatisation SEO · EN</th><td>Aucun</td><td>Identique</td></tr><tr><th scope="row">Expertise SEO · FR</th><td>Titre</td><td>Modifiée</td></tr><tr><th scope="row">Expertise SEO · EN</th><td>Description</td><td>Modifiée</td></tr></tbody></table>
+<tbody><tr><th scope="row">Guide des titres · FR</th><td>Balise title, Méta-description, H1</td><td>Modifiée</td></tr><tr><th scope="row">Guide des titres · EN</th><td>Balise title, Méta-description, H1</td><td>Modifiée</td></tr><tr><th scope="row">Automatisation SEO · FR</th><td>Aucun</td><td>Identique</td></tr><tr><th scope="row">Automatisation SEO · EN</th><td>Aucun</td><td>Identique</td></tr><tr><th scope="row">Expertise SEO · FR</th><td>Balise title</td><td>Modifiée</td></tr><tr><th scope="row">Expertise SEO · EN</th><td>Méta-description</td><td>Modifiée</td></tr></tbody></table>
 <div class="links"><a href="originals/corpus-edikka-2026-09-22.csv">22 septembre · CSV</a><a href="data/corpus-2026-12-16.csv">16 décembre · CSV</a><a href="data/comparison.json">Écarts et empreintes · JSON</a></div>
 </section>
 <section id="method">
 <p class="label">Méthode</p>
 <h2>Que mesure l’empreinte ?</h2>
-<p>Les pages sont appariées par URL et langue. Pour chaque ligne, le calcul SHA-256 utilise le titre, la meta description, le H1 puis l’URL canonique, en UTF-8, séparés par un saut de ligne LF.</p>
-<p>Ces relevés ne contiennent pas le corps entier des pages. Une empreinte identique ne garantit ni la fidélité des promesses ni l’affichage du titre dans Google. Les douze lignes restent en attente de relecture.</p>
+<p>Les pages sont appariées par URL et langue. Pour chaque ligne, le calcul SHA-256 utilise la balise <code>title</code>, la méta-description, le H1 puis l’URL canonique, en UTF-8, séparés par un saut de ligne LF.</p>
+<p>Ces relevés ne contiennent pas le corps entier des pages. Une empreinte identique ne garantit ni que le titre reflète le contenu de la page ni que Google l’affichera tel quel. Les douze lignes restent en attente de relecture.</p>
 </section>
 <section id="scenarios">
 <p class="label">Atelier Orbe · Fiction</p>

@@ -10,9 +10,9 @@ An AI title attaches a quote’s price and turnaround to the audit itself. The s
 
 ## Deux relevés · Two snapshots
 
-Entre le 22 septembre et le 16 décembre 2026, sur six pages Edikka, quatre empreintes ont changé et trois titres ont été retouchés. Sur la page SEO en anglais, la description seule a changé. Les douze observations restent en attente de relecture. Le corps complet des pages ne figure pas dans ces relevés.
+Les relevés du 22 septembre et du 16 décembre 2026 comparent six pages Edikka. Sur quatre pages, au moins un des quatre champs suivis a changé (balise `title`, méta-description, H1, URL canonique). Les empreintes diffèrent donc sur quatre pages, les balises `title` sur trois. Sur la page de l’expertise SEO en anglais, seule la méta-description a changé. Les douze observations restent en attente de relecture. Le corps complet des pages ne figure pas dans ces relevés.
 
-The same six URLs were sampled on 22 September and 16 December 2026. Four fingerprints changed and three titles changed. Only the description changed on the English SEO services page. The twelve observations remain pending review. Neither snapshot includes the full page bodies.
+The same six URLs were sampled on 22 September and 16 December 2026. On four pages, at least one of the four fields changed (`title` tag, meta description, H1, canonical URL). The fingerprints therefore differ on four pages and the `title` tags on three. Only the meta description changed on the English SEO services page. The twelve observations remain pending review. Neither snapshot includes the full page bodies.
 
 - [Septembre / September](originals/corpus-edikka-2026-09-22.csv) · [Décembre / December](lab/corpus-2026-12-16.csv) · [Écarts / Differences](https://edikkaweb.github.io/metadata-review-demo/data/comparison.json)
 - [Scénarios fictifs / Fictional cases](lab/scenarios.mjs) · [Tests](tests/) · [Protocole / Protocol](docs/REPRODUCTION.md)

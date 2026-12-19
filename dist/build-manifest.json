@@ -73,18 +73,18 @@
     },
     {
       "path": "index-en.html",
-      "bytes": 5621,
-      "sha256": "7d40170269191c4d169dccbabceec81c7f94507f35ea7965f132df8a19b376ad"
+      "bytes": 5770,
+      "sha256": "d52cca774fdf2c6dacb46dfaaecbe38b26ba244b207f9eb6b28f5ab2e318e00a"
     },
     {
       "path": "index.html",
-      "bytes": 5874,
-      "sha256": "d8118608e858b0c058b731cb2dff536a1931ff25906d159fbbaf8014ac7f5b7c"
+      "bytes": 6081,
+      "sha256": "ec8faf58d710abab61a8f35bb186abe331e828a12327511c2f22ebf5fe1c5b30"
     },
     {
       "path": "metadata-review.zip",
-      "bytes": 431192,
-      "sha256": "e615ca0427a4e885ee3e9683e739fd153ba9ce2573174c1601d52ebcb62d76b6"
+      "bytes": 432177,
+      "sha256": "592801e8c699dd92a47a972d19e992baaa5d386894cdedd1c81be995654dd9cf"
     },
     {
       "path": "originals/corpus-edikka-2026-09-22.csv",
@@ -139,7 +139,7 @@
     {
       "path": "SHA256SUMS.txt",
       "bytes": 86,
-      "sha256": "a5dccfbd247cdca42cb0b8de602f27cdd88b9dbe0066b073cade190551c8b10b"
+      "sha256": "9d90e1510d83d20376aefacc2a250c1936966c9987b4546b51111d41d2fb7d73"
     }
   ]
 }
