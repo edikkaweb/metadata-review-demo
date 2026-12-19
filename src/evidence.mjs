@@ -6,7 +6,7 @@ export function page(lang, results) {
  const lab="https://www.edikka.com/"+t("bibliotheque/validation-des-titres","en/library/title-review");
  const title=t("Relecture des titres IA · Preuves et méthode","AI title review · Evidence and method");
  const description=t("Comparez six pages Edikka à deux dates, recalculez les empreintes des métadonnées et rejouez les cinq décisions éditoriales fictives hors ligne.","Compare six Edikka pages on two dates, recompute their metadata fingerprints and replay five fictional editorial decisions offline.");
- const names=[t("Guide des titres","Title guide"),t("Automatisation SEO","SEO automation"),t("Expertise SEO","SEO services")];
+ const names=[t("Guide des titres","Title guide"),t("Automatiser le SEO","SEO automation"),t("Expertise SEO","SEO services")];
  const labels={title:t("Balise title","Title tag"),description:t("Méta-description","Meta description"),h1:"H1",canonical:t("URL canonique","Canonical URL")};
  return `<!doctype html>
 <html lang="${lang}"><head>
@@ -22,7 +22,7 @@ export function page(lang, results) {
 <main>
 <section class="lead">
 <p class="label">${t("IA et relecture éditoriale","AI and editorial review")}</p>
-<h1>${t("Six pages comparées. Trois titres modifiés.","Six pages compared. Three title tags changed.")}</h1>
+<h1>${t("Six pages comparées. Trois balises title modifiées.","Six pages compared. Three title tags changed.")}</h1>
 <p>${t("Sur quatre des six pages, au moins un des quatre champs suivis a changé. Comparez le titre de l’onglet (balise <code>title</code>), la méta-description, le titre principal de la page (H1) et l’URL canonique.","At least one of the four fields changed on four of the six pages. Compare the browser tab title (<code>title</code> tag), meta description, main page heading (H1) and canonical URL.")}</p>
 <nav aria-label="${t("Accès direct","Quick links")}"><a class="cta" data-lab href="${lab}#experiment">${t("Essayer le labo sur Edikka","Try the lab on Edikka")}</a><a href="#replay">${t("Reproduire le résultat","Reproduce the result")}</a></nav>
 </section>
